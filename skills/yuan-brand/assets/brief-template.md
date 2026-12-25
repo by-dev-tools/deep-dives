@@ -33,7 +33,7 @@ Started: <YYYY-MM-DD> · Last session: <YYYY-MM-DD>
 - The gap — Meant: (the one core value) / Now: (what expresses it, what doesn't):
 
 ## Guiding principles
-<!-- Lines the human explicitly adopts during the run. Each one becomes a test in Phase 9. -->
+<!-- Lines the human explicitly adopts during the run. Each one becomes a test in Phase 10. -->
 
 ## Existing elements
 <!-- Only if Phase 1b ran. Every call is the human's and starts as open. None may be open at Phase 11. -->
@@ -72,12 +72,15 @@ Reluctant to give up (and why):
 - What we refuse to overclaim:
 - Where the patina shows:
 
+## Voice
+- Speaker (who's talking, what relationship):
+- Direction (chosen, and the ones set aside):
+- Sentence grammar (the common shape, and when it breaks):
+- Sample lines:
+- Where the edge appears in words (and where it must not):
+
 ## Name
 <!-- Or: "Skipped — name fixed as <X>." -->
-
-## Experiments
-| Experiment | What it reveals | Result that would change the brief |
-|---|---|---|
 
 ## Nos log
 <!-- Append only. The human's nos only: what was rejected, and why. This is the count of 99. -->

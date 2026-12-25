@@ -114,7 +114,7 @@ Two sections only ever grow, and you never prune them:
 One more section, **Guiding principles**, holds lines the human adopts along
 the way as tests for the design ("recede into your life"). They aren't the
 truth, which is about people, and they aren't the gap. Each one becomes a test
-in Phase 9. Add one only when the human explicitly adopts it, and drop one
+in Phase 10. Add one only when the human explicitly adopts it, and drop one
 only when they say so. Write each in the human's own words, with its test.
 If two overlap, say so, and leave them separate unless the human merges
 them.
@@ -142,8 +142,9 @@ for what it could become before proposing something new.
 - **Layer (6):** count the readings of the existing mark and name first, then
   look for readings they could carry.
 - **Teeth (7):** start from the soft spots the read-back found.
-- **Name (8):** run the existing name through the same three tests.
-- **Edit (9) and Distill (11):** every row in the ledger needs a call from the
+- **Voice (8):** start from the read-back's speaker and the existing copy.
+- **Name (9):** run the existing name through the same three tests.
+- **Edit (10) and Distill (11):** every row in the ledger needs a call from the
   human, and the brief records what changed and why.
 
 ### Phase 1: Intake `intake`
@@ -187,8 +188,8 @@ can't get for themselves.
    intent you've already absorbed: the human's dinner sentence, a repo
    description, an auto-loaded `CLAUDE.md`, anything said earlier in the
    session. Your read-back can't be blind to these, so say so. A truly blind
-   read needs a person who has never heard of the product, and that makes a
-   good Phase 10 experiment.
+   read needs a person who has never heard of the product; the human can try
+   that on their own if they want.
 2. **Look at the expressed pile only.** Scale the effort to what exists. For a
    large project, start with what a newcomer meets first: the name, the mark,
    the first screens, onboarding and empty-state copy, the landing page. List
@@ -260,7 +261,7 @@ replace / not brand*). *Not brand* is for baselines. Every call starts as *open*
 3. Apply the litmus test, *"Could anyone have guessed this?"*, to whatever
    **already exists**: the working name, any existing mark, and the phrasing
    of the dinner sentence. Report what you find. What happens to any of it is
-   the human's call, and if it's the name, that's settled in Phase 8.
+   the human's call, and if it's the name, that's settled in Phase 9.
 4. Ask what is **condescending** in the obvious reading: what does it assume
    the audience can't handle? The human's reasons for pushing past entries
    ("too optimizer", "alarmist") usually answer this already. Collect those
@@ -329,7 +330,10 @@ it. Don't keep going for the sake of it.
 
 ### Phase 5: Build the world before the logo `world` (§4, §5, §6)
 
-*Gate: an earned why.* Hold off on marks, names, and type in this phase. If
+*Gate: an earned why.* Hold off on marks, names, and type in this phase.
+Keep visuals at sketch level here and in Phase 6: one round to judge an idea,
+not rounds of refinement. Refinement waits until the words (truth, teeth,
+voice) are settled; see "Words before polish" in the running rules. If
 the human brings one up, park it in Session notes for Phase 6 or 8.
 
 1. **Physical and visual analogues** of the truth (multiplicity → prism,
@@ -352,9 +356,10 @@ the human brings one up, park it in Session notes for Phase 6 or 8.
    words, and keep the page itself neutral, so your styling doesn't become
    part of the world.
    Give every card and repeated element a unique, readable id (`dawn`,
-   `midday`), so a comment always says which one it's about. When a choice
-   is a matter of degree, give the human a slider and a way to copy the
-   values back, rather than another round of fixed options.
+   `midday`), so a comment always says which one it's about. From the first
+   visual round, give every matter of degree (strength, weight, timing,
+   colour) a slider and a Copy values button, rather than rounds of fixed
+   options.
 3. **Adjacent creative work (§5).** Offer 2–3 small exercises and let the human
    choose one. Do not do them yourself:
    - Score it: what music is this? Genre, instrument, a specific track, how
@@ -423,7 +428,34 @@ Then go through the work so far and point out **every place it has gone
 
 *Artifact:* `## Teeth`: the edges, kept on purpose.
 
-### Phase 8: Name `name` (§13), only if a name is needed
+### Phase 8: Voice `voice` (§9, §11, §12)
+
+*Gate: Teeth exists.*
+
+The words carry the brand's promise more than any visual. Settle them before
+the look gets refined.
+
+1. **Speaker:** who is talking: no one, a *we*, an *it*, a person? Each
+   implies a relationship with the reader. Ask which one is true.
+2. **Directions:** write 2–3 voice directions, each applied to the same
+   situations, so the human compares voices, not content. Use the product's
+   real situations, for example: a normal day, a single moment that doesn't
+   matter, a change that does, nothing to say yet, an interruption. Keep
+   every line in the product's honest limits (what it can and can't know).
+3. **Sentence grammar:** find the shape of the product's most common
+   sentence (for example, *[timescale], [subject] [what changed]*), and where
+   it should break that shape on purpose (urgent news leads).
+4. **The edge in words:** decide where the teeth from Phase 7 actually appear
+   in copy, and where they must not (daily glances, for example).
+5. Check every direction against the obvious map's tone lane and the
+   guiding principles. If the product is regulated (health, finance), flag
+   any line that makes a claim and say a specialist must review it.
+
+*Artifact:* `## Voice`: the speaker, the chosen direction, the sentence
+grammar, sample lines, and where the edge appears. *Close:* "Read these lines
+aloud. Do they sound like one voice you believe?"
+
+### Phase 9: Name `name` (§13), only if a name is needed
 
 *Gate: Teeth exists. If the name is a keep, ask whether it's settled or still
 provisional. If it's settled, skip this phase and say you skipped it.*
@@ -443,9 +475,9 @@ it reliably.
 *Artifact:* `## Name`: the names considered, the test results, and the
 human's nos.
 
-### Phase 9: Edit to coherence `edit` (§10, §11, §12, §15)
+### Phase 10: Edit to coherence `edit` (§10, §11, §12, §15)
 
-*Gate: World, Symbol, and Teeth all exist.*
+*Gate: World, Symbol, Teeth and Voice all exist.*
 
 This is the subtractive pass. For **every element** in the brief:
 
@@ -464,38 +496,25 @@ This is the subtractive pass. For **every element** in the brief:
 Coherence is not minimalism (§11). Don't cut depth just to look simple. Cut
 what has no point of view.
 
+Then the **legibility pass**: now that the concept has converged, find where
+its depth gets in the way of the first read, and fix the first read without
+throwing away the layers. Colour or form should never carry meaning alone;
+the words should say it too.
+
 You flag; the human cuts. *Artifact:* every cut goes into the nos log, and
 the brief usually gets shorter.
 *Close:* "Read the whole brief top to bottom. Where does it stop sounding like
 one voice?"
 
-### Phase 10: Social experiments, then legibility `experiments` (§14)
-
-*Gate: an edited brief.*
-
-Don't run user research ("which logo do you like?"). Instead, design **1–3
-social experiments** that give people a chance to *reveal* something without
-being asked directly. For example: put the symbol in front of someone without
-explaining it, and record what they assume. If something already exists,
-give it to a stranger cold and compare what they say with the read-back. Put
-the name in a sentence
-someone else has to say out loud. Leave the world wall up, and note what
-visitors touch first. For each experiment, write down **what result would
-change the brief**. An experiment that can't change anything is just theater.
-
-Then do the **legibility pass**. Now that the concept has converged, make it
-something people can read instantly. Find where the depth is getting in the
-way of the first read, and fix the first read without throwing away the
-layers.
-
-*Artifact:* `## Experiments` (designed; the human runs them).
-
 ### Phase 11: Distill `distill`
 
-*Gate: Phases 3–7 and 9 are complete.* Phase 8 is complete or explicitly
-skipped. Phase 10 has at least been designed, or the human has chosen to skip
-it (record that, and keep any drafted experiments on file). If Phase 1b ran, no ledger row
-is still *open*.
+*Gate: Phases 3–8 and 10 are complete.* Phase 9 is complete or explicitly
+skipped. If Phase 1b ran, no ledger row is still *open*.
+
+**First, list every open item** in the brief: unanswered questions, values
+still being tuned, wording marked provisional, anything deferred. Show the
+list to the human. Anything they don't settle now is marked *(open)* in the
+summary, so the brief never reads as more finished than it is.
 
 Write the `## Brand brief` section at the top of the file:
 - **Truth:** one sentence, one word.
@@ -503,7 +522,9 @@ Write the `## Brand brief` section at the top of the file:
 - **World:** the thread, plus the 5 references that carry it best.
 - **Symbol & tension**, including its readings.
 - **Teeth**.
-- **Name**, if Phase 8 ran.
+- **Voice:** the speaker, the direction, the sentence grammar, and where the
+  edge appears.
+- **Name**, if Phase 9 ran.
 - **What changed and why**, if Phase 1b ran: each ledger row's final call, with
   one line of reasoning in the human's words.
 - **Obvious map**: the 10 entries that matter most, each marked *pushed past*
@@ -565,6 +586,11 @@ and the human may come back to it when they're ready.
   positions and movement are easy to misread ("top right to bottom right").
   Say back what you'll draw in one line, in the sketch's own caption, so a
   misreading shows up as soon as the page opens.
+- **Words before polish.** Before a second round of refinement on any visual
+  element, check whether the truth, the teeth and the voice are settled. If
+  they aren't, say so and recommend settling them first. Visual polish
+  assumes the words are right; refining the look on top of unsettled words
+  spends rounds in the wrong place (§15).
 - **Sketch to explain, never to propose.** When the human can't judge a
   candidate from words ("I'd have to see it"), make a plain grey diagram or a
   small interactive sketch of the *idea*. Say on the page that no colour,
@@ -577,7 +603,7 @@ and the human may come back to it when they're ready.
   logo. If the human wants to explore image-making after Phase 11, the brief is
   what that work answers to.
 - **If the human is in a hurry**, offer a compressed run: Phases 2, 3, 5 (only
-  steps 1 and 4), 6, and 7 in one sitting. Write `Mode: compressed` into the
+  steps 1 and 4), 6, 7 and 8 in one sitting. Write `Mode: compressed` into the
   brief, since the why will not have been earned yet.
 - **AI is a tool, not the point of view (§12).** Anything you generate goes
   into the brief only once the human has edited it. The exception is the
