@@ -15,9 +15,8 @@ together.
 | Skill | What the session does | Inspired by |
 |---|---|---|
 | `/deep-dives:puckett-uncommon-care` | Pushes **one interaction** from functional to cared-for. Claude maps the obvious version, builds rough live sketches with tuning sliders, and reads them through eight lenses. You touch each sketch, choose one, and take it deeper. The tuned values are what you keep. | Josh Puckett |
+| `/deep-dives:yuan-brand` | Builds a **brand** from a human truth outward. Claude maps the obvious answers, helps you find and earn the truth, builds the world before any logo, layers a symbol, keeps the brand's edges, and edits to coherence; you make every call. For a brand that already exists (even a prototype), it first reads back what the brand says today. Decisions accumulate in one working brief across sessions. | Jason Yuan |
 
-`/deep-dives:yuan-brand`, a session for building a brand from a human truth
-outward (inspired by Jason Yuan), is in development and will land here next.
 
 Each skill runs only when you invoke it. Its approach is written down in its
 own `references/doctrine.md`, and the skill cites that file as it goes.
@@ -45,7 +44,7 @@ plainly than leave you to guess.
   (2026). Josh teaches this properly in his own library,
   [Interface Craft](https://www.interfacecraft.dev). If the skill is useful to
   you, that's where to go next.
-- **Jason Yuan: thoughtful brands.** The brand session, once it lands, draws on
+- **Jason Yuan: thoughtful brands.** The brand session draws on
   Jason's Dive Club conversation,
   [*Designing 99 "No"s for a single "Yes"*](https://www.youtube.com/watch?v=qsuqgj4tn0k)
   (2026).
